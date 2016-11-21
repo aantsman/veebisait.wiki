@@ -7,3 +7,6 @@ http://aantsman.xyz/sitemap_index.xml
 
 2. RSS Feed  
 http://aantsman.xyz/feed/
+
+3. Faviconid
+
