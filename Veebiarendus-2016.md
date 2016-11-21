@@ -2,8 +2,8 @@
 
 Veebileht asub aadressil: http://aantsman.xyz/
 
-1. XML Sitemap
+1. XML Sitemap  
 http://aantsman.xyz/sitemap_index.xml
 
-2. RSS Feed
+2. RSS Feed  
 http://aantsman.xyz/feed/
