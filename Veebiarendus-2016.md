@@ -1,4 +1,3 @@
-##Veebiarendus 2016
 ###Installeerimise juhis ja tõendus funktsionaalsuste kohta
 
 Veebileht asub aadressil: http://aantsman.xyz/
