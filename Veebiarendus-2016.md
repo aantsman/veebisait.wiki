@@ -10,13 +10,11 @@ http://aantsman.xyz/sitemap_index.xml
     RSS Feed     
 http://aantsman.xyz/feed/
 
-Faviconid  
-![](http://imgur.com/a/YhKsa)
-![](http://i.imgur.com/iAjk9AA.png)
-
 
 >1. Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).  
->2. Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.  
+
+
+>2. Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.    
 >3. Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.  
 >4. Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
 >5. Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.  
@@ -30,7 +28,10 @@ Faviconid
 >13. Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).  
 >14. Saidi kujundus töötab hästi mobiilsel seadmel.  
 >15. Saidil on varundamine väljaspool serverit (andmebaas ja failid).  
+
 >16. Saidil on genereeritud sobivad favicon’id.  
+![](http://i.imgur.com/iAjk9AA.png)  
+
 >17. Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).  
 >18. Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
 
