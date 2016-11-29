@@ -7,9 +7,7 @@ Veebileht asub aadressil: http://aantsman.xyz/
 > **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**  
 
 Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostingeri enda sisest 'Kaitstud kaustade salasõna'. 
-![](http://i.imgur.com/zsaOc7E.png)
-
-> **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**    
+![](http://i.imgur.com/zsaOc7E.png) 
 
 > **Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.** 
 
@@ -25,11 +23,11 @@ Saidil on võimalik kommenteerida uudisnuppe WordPress'i enda sisese kommenteeri
 Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wordpress.org/plugins/contact-form-with-captcha/), millele on reCAPTCHA juba külge lisatud.  
 ![](http://i.imgur.com/emTwchF.png)
 
- Saidile on lisatud Google Analytics.  
+> **Saidile on lisatud Google Analytics.**  
 
- Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.  
+> **Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.**  
 
- Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.  
+> **Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.**  
 
 > **Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab.**  
 
@@ -63,12 +61,7 @@ Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/), mis on au
 Saidile valitud teemal oli võimalik lisada favicon'e lihtsalt pilti üles laadides.
 ![](http://i.imgur.com/iAjk9AA.png)  
 
- Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).  
+> **Saidil on üles seatud A-B testimine (nt Google Analytics’i kaudu).**  
 
-> Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
 
-Installeerimise juhis on leitav lingilt: 
-  
-  
 ***
-
