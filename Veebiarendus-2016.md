@@ -6,13 +6,14 @@ Veebileht asub aadressil: http://aantsman.xyz/
 
 > **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**  
 
-Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostingeri enda sisest 'Kaitstud kaustade salasõna'. ![](http://i.imgur.com/zsaOc7E.png)
+Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostingeri enda sisest 'Kaitstud kaustade salasõna'. 
+![](http://i.imgur.com/zsaOc7E.png)
 
 > **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**    
 
 > **Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.** 
 
-Saidile on lisatud plugin [Calc Read Time](https://wordpress.org/plugins/calc-read-time/), mis lisab avalehel olevatele uudisnuppudele pealkirja juurde eeldatava lugemisele kuluva aja.
+Saidile on lisatud plugin [Calc Read Time](https://wordpress.org/plugins/calc-read-time/), mis lisab avalehel olevatele uudisnuppudele pealkirja juurde eeldatava lugemisele kuluva aja.  
 ![](http://i.imgur.com/f33fhZX.png)
 
 > Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
@@ -21,7 +22,7 @@ Saidil on võimalik kommenteerida uudisnuppe WordPress'i enda sisese kommenteeri
 
 > Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.  
 
-Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wordpress.org/plugins/contact-form-with-captcha/), millele on reCAPTCHA juba külge lisatud.
+Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wordpress.org/plugins/contact-form-with-captcha/), millele on reCAPTCHA juba külge lisatud.  
 ![](http://i.imgur.com/emTwchF.png)
 
  Saidile on lisatud Google Analytics.  
@@ -54,7 +55,8 @@ Saidikaart XML kujul on kättesaadav lingilt: http://aantsman.xyz/sitemap_index.
 
 > **Saidil on varundamine väljaspool serverit (andmebaas ja failid).**
 
-Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/)
+Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/), mis on automatiseeritud ning salvestab hetkel nii andmebaasi kui ka failid DropBox'i.  
+![](http://i.imgur.com/xFSJHZs.png)
 
 > **Saidil on genereeritud sobivad favicon’id.**  
 
