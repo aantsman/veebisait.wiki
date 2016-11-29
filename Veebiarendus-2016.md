@@ -4,12 +4,12 @@ Veebileht asub aadressil: http://aantsman.xyz/
 ***
 
 
-> **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).    
+> **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud). **   
  
 
-> **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.    
+> **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**    
 
-> **Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.  
+> **Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.**  
 
  Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
 
@@ -27,27 +27,27 @@ Veebileht asub aadressil: http://aantsman.xyz/
 
  Saidil on töötav otsing (nt Google Custom Search).  
 
-> **Saidil on töötav RSS viide.  
+> **Saidil on töötav RSS viide.**  
  
 Saidi RSS viide on kättesaadab lingilt: http://aantsman.xyz/feed/  
 
-> **Saidil on saidikaart XML kujul (ingl sitemap).  
+> **Saidil on saidikaart XML kujul (ingl sitemap).**  
 
 Saidikaart XML kujul on kättesaadav lingilt: http://aantsman.xyz/sitemap_index.xml  
 
-> **Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).  
+> **Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).**  
 
 
 
-> **Saidi kujundus töötab hästi mobiilsel seadmel.  
+> **Saidi kujundus töötab hästi mobiilsel seadmel.**  
 
 
 
-> **Saidil on varundamine väljaspool serverit (andmebaas ja failid).
+> **Saidil on varundamine väljaspool serverit (andmebaas ja failid).**
 
 Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/)
 
-> **Saidil on genereeritud sobivad favicon’id.  
+> **Saidil on genereeritud sobivad favicon’id.**  
 
 ![](http://i.imgur.com/iAjk9AA.png)  
 
