@@ -3,9 +3,9 @@
 Veebileht asub aadressil: http://aantsman.xyz/
 ***
 
+> **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**  
 
-> **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**   
- 
+Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostingeri enda sisest 'Kaitstud kaustade salasõna'. ![](http://i.imgur.com/zsaOc7E.png)
 
 > **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.**    
 
@@ -13,9 +13,13 @@ Veebileht asub aadressil: http://aantsman.xyz/
 
 Saidile on lisatud plugin [Calc Read Time](https://wordpress.org/plugins/calc-read-time/), mis lisab avalehel olevatele uudisnuppudele pealkirja juurde eeldatava lugemisele kuluva aja.
 
- Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
+> Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
 
- Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.  
+Saidil on võimalik kommenteerida uudisnuppe WordPress'i enda sisese kommenteerimisfunktsiooni kaudu.
+
+> Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.  
+
+Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wordpress.org/plugins/contact-form-with-captcha/), millele on reCAPTCHA juba külge lisatud.
 
  Saidile on lisatud Google Analytics.  
 
