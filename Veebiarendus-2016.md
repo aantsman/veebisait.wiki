@@ -2,8 +2,8 @@
 
 Veebileht asub aadressil: http://aantsman.xyz/
 ***
-
-
+  
+  
 > **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).**  
 
 Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostingeri enda sisest 'Kaitstud kaustade salasõna'. 
@@ -60,11 +60,15 @@ Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/), mis on au
 
 > **Saidil on genereeritud sobivad favicon’id.**  
 
+Saidile valitud teemal oli võimalik lisada favicon'e lihtsalt pilti üles laadides.
 ![](http://i.imgur.com/iAjk9AA.png)  
 
  Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).  
 
- Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
+> Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
 
+Installeerimise juhis on leitav lingilt: 
+  
+  
 ***
 
