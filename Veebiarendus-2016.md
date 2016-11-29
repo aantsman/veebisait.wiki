@@ -3,18 +3,13 @@
 Veebileht asub aadressil: http://aantsman.xyz/
 ***
 
-    RSS Feed     
-http://aantsman.xyz/feed/
 
-
-    Saidil on HTTPS ja kasutakse muid turvalisuse norme 
-    (nt admin kataloogile on ligipääs keelatud).    
+> **Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).    
  
 
-    Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid 
-    komponente, mida ei kasutata.    
+> **Saidil on näidissisu piisavas mahus, et paistab korralik leht ja ei ole liigseid komponente, mida ei kasutata.    
 
- Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.  
+> **Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.  
 
  Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
 
@@ -26,22 +21,34 @@ http://aantsman.xyz/feed/
 
  Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.  
 
- Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab.   
+> **Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab.**  
+
+
 
  Saidil on töötav otsing (nt Google Custom Search).  
 
- Saidil on töötav RSS viide.  
+> **Saidil on töötav RSS viide.  
+ 
+Saidi RSS viide on kättesaadab lingilt: http://aantsman.xyz/feed/  
 
-     Saidil on saidikaart XML kujul (ingl sitemap).    
-http://aantsman.xyz/sitemap_index.xml  
+> **Saidil on saidikaart XML kujul (ingl sitemap).  
 
- Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).  
+Saidikaart XML kujul on kättesaadav lingilt: http://aantsman.xyz/sitemap_index.xml  
 
- Saidi kujundus töötab hästi mobiilsel seadmel.  
+> **Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).  
 
-     Saidil on varundamine väljaspool serverit (andmebaas ja failid).    
 
-     Saidil on genereeritud sobivad favicon’id.    
+
+> **Saidi kujundus töötab hästi mobiilsel seadmel.  
+
+
+
+> **Saidil on varundamine väljaspool serverit (andmebaas ja failid).
+
+Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/)
+
+> **Saidil on genereeritud sobivad favicon’id.  
+
 ![](http://i.imgur.com/iAjk9AA.png)  
 
  Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).  
