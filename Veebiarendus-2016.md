@@ -14,11 +14,11 @@ Saidil on ligipääs keelatud admin kataloogile ning selleks on kasutatud Hostin
 Saidile on lisatud plugin [Calc Read Time](https://wordpress.org/plugins/calc-read-time/), mis lisab avalehel olevatele uudisnuppudele pealkirja juurde eeldatava lugemisele kuluva aja.  
 ![](http://i.imgur.com/f33fhZX.png)
 
-> Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.  
+> **Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.**  
 
 Saidil on võimalik kommenteerida uudisnuppe WordPress'i enda sisese kommenteerimisfunktsiooni kaudu.
 
-> Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.  
+> **Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.**  
 
 Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wordpress.org/plugins/contact-form-with-captcha/), millele on reCAPTCHA juba külge lisatud.  
 ![](http://i.imgur.com/emTwchF.png)
@@ -33,7 +33,10 @@ Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wor
 
 ![](http://i.imgur.com/QvnohhA.png)
 
- Saidil on töötav otsing (nt Google Custom Search).  
+> **Saidil on töötav otsing (nt Google Custom Search).**  
+
+Saidil on kasutatud WordPress'i enda sisest otsingut.  
+![](http://i.imgur.com/g8Fuxfj.png)
 
 > **Saidil on töötav RSS viide.**  
  
