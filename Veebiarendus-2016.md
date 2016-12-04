@@ -24,10 +24,13 @@ Saidile on listud kontaktivorm pluginaga [Contact Form With Captcha](https://wor
 ![](http://i.imgur.com/emTwchF.png)
 
 > **Saidile on lisatud Google Analytics.**  
+![](http://i.imgur.com/DVxcu3b.png)
 
 > **Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.**  
+![](http://i.imgur.com/GHn3MH5.png)
 
 > **Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.**  
+![](http://i.imgur.com/KmTDIL1.jpg)
 
 > **Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab.**  
 
@@ -46,14 +49,6 @@ Saidi RSS viide on kättesaadab lingilt: http://aantsman.xyz/feed/
 
 Saidikaart XML kujul on kättesaadav lingilt: http://aantsman.xyz/sitemap_index.xml  
 
-> **Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).**  
-
-
-
-> **Saidi kujundus töötab hästi mobiilsel seadmel.**  
-
-
-
 > **Saidil on varundamine väljaspool serverit (andmebaas ja failid).**
 
 Saidil tegeleb varundamisega plugin [BackWPup](https://backwpup.com/), mis on automatiseeritud ning salvestab hetkel nii andmebaasi kui ka failid DropBox'i.  
@@ -65,6 +60,6 @@ Saidile valitud teemal oli võimalik lisada favicon'e lihtsalt pilti üles laadi
 ![](http://i.imgur.com/iAjk9AA.png)  
 
 > **Saidil on üles seatud A-B testimine (nt Google Analytics’i kaudu).**  
-
+![](http://i.imgur.com/LBNVSH3.png)
 
 ***
